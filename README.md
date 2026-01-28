@@ -156,8 +156,5 @@ This project follows standard Git Flow practices:
 
 ## 📄 License
 
-This project is proprietary to QVA Fashion Brand. All rights reserved.
+This project is proprietary to Lunim. All rights reserved.
 
----
-
-**Experience the intersection of bold contrast and timeless elegance.**
